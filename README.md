@@ -6,11 +6,13 @@ API de controle financeiro fictício para praticar Python, FastAPI, SQL e testes
 
 [Abrir demonstração online](https://dhonorio73.github.io/dh73-finance-api/).
 
+![Tela da demonstração do Dh73 Finance](./docs/preview.png)
+
 A demonstração usa dados fictícios armazenados temporariamente na aba do navegador. Ela é uma versão estática para apresentação e não se conecta à API ou ao banco de dados. Não insira dados reais.
 
-## Autoria e uso
+## Licença
 
-© 2026 Douglas Honório. Todos os direitos reservados sobre o conteúdo original do projeto. Para uso, reprodução ou distribuição, solicite autorização ao titular. As bibliotecas de terceiros permanecem sujeitas às respectivas licenças.
+Distribuído sob a licença MIT. Consulte o arquivo [LICENSE](./LICENSE). As bibliotecas de terceiros permanecem sujeitas às respectivas licenças.
 
 ## Primeiros passos no Windows
 
